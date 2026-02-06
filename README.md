@@ -1,5 +1,5 @@
 # 💫 About Me:
-i'm currently pursuing my b.tech degree<br>i'm a student of IT department<br>i'm recently learning AI & ML <br>i'm good ata academics.
+i'm currently pursuing my b.tech degree<br> IT <br>i'm recently learning AI & ML <br>i'm good ata academics.
 
 
 # 💻 Tech Stack:
